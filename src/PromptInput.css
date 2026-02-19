@@ -1,0 +1,64 @@
+.prompt-input {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.prompt-input__field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  resize: none;
+  height: 72px;
+  max-height: 20vh;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.prompt-input__field::placeholder {
+  color: var(--text-muted);
+}
+
+.prompt-input__field:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.prompt-input__field:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.prompt-input__submit {
+  align-self: flex-end;
+  padding: 0.625rem 1.25rem;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: white;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.prompt-input__submit:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.prompt-input__submit:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.prompt-input__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
